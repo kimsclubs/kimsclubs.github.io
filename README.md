@@ -25,8 +25,9 @@ If you like the theme, give it a star!
   `img: assets/img/members/<filename>` in `_projects/people_*`.
 - **Photos:** put event photos in `assets/img/photos/` and add them to
   `_pages/photos.md`. The page controls image order, captions, and grouping.
-- **Publications:** add published works to `_bibliography/papers.bib` with a
-  unique key, a verified DOI, and an `html` link to the paper.
+- **Publications:** use the existing entry format in `_bibliography/papers.bib`
+  with a unique key. Keep verified DOIs and online dates in source comments so
+  they do not add buttons or badges to the list.
 - Use lowercase image names without spaces and unique basenames per folder so
   the generated responsive WebP files do not overwrite one another.
 
