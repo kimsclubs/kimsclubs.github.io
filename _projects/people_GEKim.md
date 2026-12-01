@@ -1,6 +1,6 @@
 ---
 layout: page
-title: GE <br> Kim <br> &nbsp;
+title: Goeun <br> Kim <br> &nbsp;
 description: B.S. Student
 img: assets/img/members/gekim.jpg
 importance: 15
