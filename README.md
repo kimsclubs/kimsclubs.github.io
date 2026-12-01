@@ -19,6 +19,17 @@
 A simple, clean, and responsive [Jekyll](https://jekyllrb.com/) theme for academics.
 If you like the theme, give it a star!
 
+## MICS Lab site content
+
+- **People:** put profile photos in `assets/img/members/` and set the matching
+  `img: assets/img/members/<filename>` in `_projects/people_*`.
+- **Photos:** put event photos in `assets/img/photos/` and add them to
+  `_pages/photos.md`. The page controls image order, captions, and grouping.
+- **Publications:** add published works to `_bibliography/papers.bib` with a
+  unique key, a verified DOI, and an `html` link to the paper.
+- Use lowercase image names without spaces and unique basenames per folder so
+  the generated responsive WebP files do not overwrite one another.
+
 [![Preview](https://raw.githubusercontent.com/alshedivat/al-folio/master/assets/img/al-folio-preview.png)](https://alshedivat.github.io/al-folio/)
 
 ## User community

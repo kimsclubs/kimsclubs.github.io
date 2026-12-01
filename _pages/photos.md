@@ -11,7 +11,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/260813.jpg" title="2026 summer" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/260813.jpg" title="2026 summer" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -22,10 +22,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/26W_grad1.jpeg" title="2026 winter graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/26w-grad1.jpeg" title="2026 winter graduation" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/26W_grad2.jpeg" title="2026 winter graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/26w-grad2.jpeg" title="2026 winter graduation" class="img-fluid rounded z-depth-1" %}
     </div>    
 </div>
 <div class="caption">
@@ -36,7 +36,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025ECTC_SJKim.jpg" title="May 2025 ECTC conference in Dallas, TX, USA" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025ectc-sjkim.jpg" title="May 2025 ECTC conference in Dallas, TX, USA" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -47,13 +47,13 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025Med_Moh.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025med-moh.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025Med_Tal.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025med-tal.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025Med_KWPark.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025med-kwpark.jpg" title="May 2025 Medical&Biological engineering conference in jeju" class="img-fluid rounded z-depth-1" %}
     </div>
     
 </div>
@@ -65,7 +65,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025winter grad.jpg" title="2025winter graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025winter-grad.jpg" title="2025winter graduation" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -76,7 +76,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025RF_SJKim.jpg" title="2025 KIEES" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025rf-sjkim.jpg" title="2025 KIEES" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -87,7 +87,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2025KCS_YJKim_YYoo.jpeg" title="2025 KCS" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2025kcs-yjkim-yyoo.jpeg" title="2025 KCS" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -98,7 +98,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2024summer_grad.JPG" title="2024summer graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2024summer-grad.jpg" title="2024summer graduation" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -109,10 +109,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2024EMBC_CHKim.jpg" title="July 2024 EMBC conference in Orlando, FL, USA" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2024embc-chkim.jpg" title="July 2024 EMBC conference in Orlando, FL, USA" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2024EMBC_YYoo.jpg" title="July 2024 EMBC conference in Orlando, FL, USA" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2024embc-yyoo.jpg" title="July 2024 EMBC conference in Orlando, FL, USA" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -123,10 +123,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/Seoul Marathon 1.JPG" title="Seoul Marathon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/seoul-marathon-1.jpg" title="Seoul Marathon" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/Seoul Marathon 2.JPG" title="Seoul Marathon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/seoul-marathon-2.jpg" title="Seoul Marathon" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -137,10 +137,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2024winter graduation.jpg" title="2024winter graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2024winter-graduation.jpg" title="2024winter graduation" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2024winter graduation2.JPG" title="2024winter graduation" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2024winter-graduation2.jpg" title="2024winter graduation" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -151,10 +151,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/KIEES_winter_jeju_dong.jpg" title="KIEES_winter_jeju" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/kiees-winter-jeju-dong.jpg" title="KIEES_winter_jeju" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/KIEES_winter_jeju_so.jpg" title="KIEES_winter_jeju" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/kiees-winter-jeju-so.jpg" title="KIEES_winter_jeju" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -165,7 +165,7 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2023_winter_party.jpg" title="2023 Winter party" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2023-winter-party.jpg" title="2023 Winter party" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -177,10 +177,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2023Fall_picnic_lunch_with_heart.JPG" title="2023 Fall picnic" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2023fall-picnic-lunch-with-heart.jpg" title="2023 Fall picnic" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2023Fall_picnic_Thumb.JPG" title="2023 Fall picnic2" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2023fall-picnic-thumb.jpg" title="2023 Fall picnic2" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -190,7 +190,7 @@ nav_order: 5
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2023summerP.jpg" title="2023summerP" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2023summerp.jpg" title="2023summerP" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -200,10 +200,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2022bowling.jpeg" title="2022grad" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2022bowling.jpeg" title="2022grad" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2022bowl2.jpeg" title="2022grad2" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2022bowl2.jpeg" title="2022grad2" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -214,10 +214,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm-6 mt-4 mt-md-0">
-        {% include figure.html path="assets/img/2022grad.jpeg" title="2022grad" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2022grad.jpeg" title="2022grad" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/2022grad2.jpeg" title="2022grad2" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/2022grad2.jpeg" title="2022grad2" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -228,10 +228,10 @@ nav_order: 5
 <br>
 <div class="row">
     <div class="col-sm-7 mt-4 mt-md-0">
-        {% include figure.html path="assets/img/21grad.jpeg" title="2021grad" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/21grad.jpeg" title="2021grad" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/21grad2.jpeg" title="2021grad2" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/photos/21grad2.jpeg" title="2021grad2" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
