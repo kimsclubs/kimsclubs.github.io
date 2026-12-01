@@ -2,7 +2,7 @@
 layout: page
 title: Young-Joon Kim
 description: Associate Professor
-img: assets/img/ykim.jpg
+img: assets/img/members/ykim.jpg
 importance: 1
 category: principal investigator
 ---
