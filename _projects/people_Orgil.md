@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Mendbayar <br> Munkh <br> <strong>Orgil</strong>
+title: Mendbayar Munkh &quot;Orgil&quot;
 description: M.S. Student
 img: assets/img/members/orgil.jpg
 importance: 11.5
